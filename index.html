@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <style>
+        table,td{
+            border: 5px solid green;
+        }
+        .n{
+            height: 50px;
+            width: 50px;
+            border-radius: 100%;
+            background-color: red;
+            color: white;
+            font-size: 20px;
+        }
+        .s{
+            height: 50px;
+            width: 50px;
+            border-radius: 100%;
+            background-color: orange;
+            color: white;
+            font-size: 20px; 
+        }
+        #display{
+            font-size: 20px;
+            text-align: right;
+        }
+    </style>
+</head>
+<body>
+    <center>
+        <h1>Calculator</h1> 
+    <table>
+        <tr>
+            <td colspan="4">
+                <input type="text" id="display" disabled>
+            </td>
+        </tr>
+          <tr>
+            <td>
+                <input type="button" name="b(" value="(" onclick="display.value+='('" class="s">
+            </td>
+            <td>
+                <input type="button" name="b)" value=")" onclick="display.value+=')'" class="s">
+            </td>
+            <td>
+                <input type="button" name="b%" value="%" onclick="display.value+='%'" class="s">
+            </td>
+            <td>
+                <input type="button" name="b**" value="**" onclick="display.value+='**'" class="s">
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <input type="button" name="b7" value="7" onclick="display.value+='7'" class="n">
+            </td>
+            <td>
+                <input type="button" name="b8" value="8" onclick="display.value+='8'" class="n">
+            </td>
+            <td>
+                <input type="button" name="b9" value="9" onclick="display.value+='9'" class="n">
+            </td>
+            <td>
+                <input type="button" name="b/" value="/" onclick="display.value+='/'" class="s">
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <input type="button" name="b4" value="4" onclick="display.value+='4'" class="n">
+            </td>
+            <td>
+                <input type="button" name="b5" value="5" onclick="display.value+='5'" class="n">
+            </td>
+            <td>
+                <input type="button" name="b6" value="6" onclick="display.value+='6'" class="n">
+            </td>
+            <td>
+                <input type="button" name="b*" value="*" onclick="display.value+='*'" class="s">
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <input type="button" name="b1" value="1" onclick="display.value+='1'" class="n">
+            </td>
+            <td>
+                <input type="button" name="b2" value="2" onclick="display.value+='2'" class="n">
+            </td>
+            <td>
+                <input type="button" name="b3" value="3" onclick="display.value+='3'" class="n">
+            </td>
+            <td>
+                <input type="button" name="b-" value="-" onclick="display.value+='-'" class="s">
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <input type="button" name="b0" value="0" onclick="display.value+='0'" class="n">
+            </td>
+            <td>
+                <input type="button" name="bAC" value="AC" onclick="display.value=''" class="s">
+            </td>
+            <td>
+                <input type="button" name="b=" value="=" onclick="display.value=eval(display.value)" class="s">
+            </td>
+            <td>
+                <input type="button" name="b+" value="+" onclick="display.value+='+'" class="s">
+            </td>
+        </tr>
+    </table>
+    </center>
+    
+</body>
+</html>
